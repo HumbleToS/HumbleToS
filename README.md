@@ -4,5 +4,5 @@ I click buttons
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="languages-dark.svg">
-  <img src="languages-light.svg" width="100%" alt="Languages by share of source: Python 50.3%, TypeScript 20.5%, JavaScript 13.0%, HTML 9.0%, CSS 3.6%, Rust 3.2%, Other 0.5%">
+  <img src="languages-light.svg" width="100%" alt="Languages by share of source: Python 47.7%, TypeScript 24.0%, JavaScript 12.3%, HTML 8.5%, CSS 3.8%, Rust 3.1%, Other 0.6%">
 </picture>
