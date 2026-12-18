@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="130" viewBox="0 0 420 130" role="img" aria-label="Languages by share of source: Python 61.0%, TypeScript 17.3%, JavaScript 9.7%, HTML 6.2%, CSS 3.2%, Rust 2.2%, Other 0.4%">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="130" viewBox="0 0 420 130" role="img" aria-label="Languages by share of source: Python 61.4%, TypeScript 17.1%, JavaScript 9.7%, HTML 6.1%, CSS 3.1%, Rust 2.2%, Other 0.4%">
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
     .figure { font-size: 22px; font-weight: 600; fill: #1f2328; }
@@ -6,17 +6,17 @@
     .name { font-size: 12px; fill: #59636e; }
     @keyframes reveal { from { transform: scaleX(0); } }
     @keyframes rise { from { opacity: 0; transform: translateY(6px); } }
-    .s0 { animation: reveal 387ms cubic-bezier(0.58, 0, 0.67, 0.53) 0ms backwards; }
+    .s0 { animation: reveal 389ms cubic-bezier(0.58, 0, 0.67, 0.53) 0ms backwards; }
     .c0 { animation: rise 450ms cubic-bezier(0.2, 0.8, 0.2, 1) 1000ms backwards; }
-    .s1 { animation: reveal 98ms cubic-bezier(0.28, 0.35, 0.6, 0.69) 390ms backwards; }
+    .s1 { animation: reveal 98ms cubic-bezier(0.28, 0.35, 0.61, 0.69) 391ms backwards; }
     .c1 { animation: rise 450ms cubic-bezier(0.2, 0.8, 0.2, 1) 1060ms backwards; }
-    .s2 { animation: reveal 88ms cubic-bezier(0.3, 0.36, 0.63, 0.7) 492ms backwards; }
+    .s2 { animation: reveal 88ms cubic-bezier(0.3, 0.36, 0.63, 0.7) 493ms backwards; }
     .c2 { animation: rise 450ms cubic-bezier(0.2, 0.8, 0.2, 1) 1120ms backwards; }
-    .s3 { animation: reveal 87ms cubic-bezier(0.3, 0.37, 0.64, 0.71) 585ms backwards; }
+    .s3 { animation: reveal 87ms cubic-bezier(0.3, 0.37, 0.64, 0.71) 587ms backwards; }
     .c3 { animation: rise 450ms cubic-bezier(0.2, 0.8, 0.2, 1) 1180ms backwards; }
-    .s4 { animation: reveal 69ms cubic-bezier(0.31, 0.37, 0.65, 0.71) 681ms backwards; }
+    .s4 { animation: reveal 69ms cubic-bezier(0.31, 0.37, 0.65, 0.71) 682ms backwards; }
     .c4 { animation: rise 450ms cubic-bezier(0.2, 0.8, 0.2, 1) 1240ms backwards; }
-    .s5 { animation: reveal 81ms cubic-bezier(0.31, 0.4, 0.65, 0.74) 764ms backwards; }
+    .s5 { animation: reveal 80ms cubic-bezier(0.31, 0.4, 0.65, 0.74) 765ms backwards; }
     .c5 { animation: rise 450ms cubic-bezier(0.2, 0.8, 0.2, 1) 1300ms backwards; }
     .s6 { animation: reveal 128ms cubic-bezier(0.31, 0.65, 0.64, 1) 872ms backwards; }
     .c6 { animation: rise 450ms cubic-bezier(0.2, 0.8, 0.2, 1) 1360ms backwards; }
@@ -24,21 +24,21 @@
   </style>
   <clipPath id="bar"><rect width="420" height="8" rx="4"/></clipPath>
   <g clip-path="url(#bar)">
-    <g transform="translate(0 0)"><rect class="s0" width="246.64" height="8" fill="#257de0"/></g>
-    <g transform="translate(248.64 0)"><rect class="s1" width="70.56" height="8" fill="#f47230"/></g>
-    <g transform="translate(321.2 0)"><rect class="s2" width="39.75" height="8" fill="#00b894"/></g>
-    <g transform="translate(362.95 0)"><rect class="s3" width="25.15" height="8" fill="#f2a600"/></g>
-    <g transform="translate(390.1 0)"><rect class="s4" width="12.93" height="8" fill="#ee7fac"/></g>
-    <g transform="translate(405.03 0)"><rect class="s5" width="8.97" height="8" fill="#008a17"/></g>
+    <g transform="translate(0 0)"><rect class="s0" width="248.04" height="8" fill="#257de0"/></g>
+    <g transform="translate(250.04 0)"><rect class="s1" width="69.93" height="8" fill="#f47230"/></g>
+    <g transform="translate(321.97 0)"><rect class="s2" width="39.39" height="8" fill="#00b894"/></g>
+    <g transform="translate(363.36 0)"><rect class="s3" width="24.93" height="8" fill="#f2a600"/></g>
+    <g transform="translate(390.29 0)"><rect class="s4" width="12.82" height="8" fill="#ee7fac"/></g>
+    <g transform="translate(405.11 0)"><rect class="s5" width="8.89" height="8" fill="#008a17"/></g>
     <g transform="translate(416 0)"><rect class="s6" width="4" height="8" fill="#818b98"/></g>
   </g>
   <g class="c0">
-    <text class="figure" x="1" y="44">61.0<tspan class="unit" dx="1">%</tspan></text>
+    <text class="figure" x="1" y="44">61.4<tspan class="unit" dx="1">%</tspan></text>
     <circle cx="5" cy="59.8" r="4" fill="#257de0"/>
     <text class="name" x="15" y="64">Python</text>
   </g>
   <g class="c1">
-    <text class="figure" x="106" y="44">17.3<tspan class="unit" dx="1">%</tspan></text>
+    <text class="figure" x="106" y="44">17.1<tspan class="unit" dx="1">%</tspan></text>
     <circle cx="110" cy="59.8" r="4" fill="#f47230"/>
     <text class="name" x="120" y="64">TypeScript</text>
   </g>
@@ -48,12 +48,12 @@
     <text class="name" x="225" y="64">JavaScript</text>
   </g>
   <g class="c3">
-    <text class="figure" x="316" y="44">6.2<tspan class="unit" dx="1">%</tspan></text>
+    <text class="figure" x="316" y="44">6.1<tspan class="unit" dx="1">%</tspan></text>
     <circle cx="320" cy="59.8" r="4" fill="#f2a600"/>
     <text class="name" x="330" y="64">HTML</text>
   </g>
   <g class="c4">
-    <text class="figure" x="1" y="104">3.2<tspan class="unit" dx="1">%</tspan></text>
+    <text class="figure" x="1" y="104">3.1<tspan class="unit" dx="1">%</tspan></text>
     <circle cx="5" cy="119.8" r="4" fill="#ee7fac"/>
     <text class="name" x="15" y="124">CSS</text>
   </g>
