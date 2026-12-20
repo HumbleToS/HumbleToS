@@ -14,7 +14,7 @@
     .c2 { animation: rise 450ms cubic-bezier(0.2, 0.8, 0.2, 1) 1120ms backwards; }
     .s3 { animation: reveal 86ms cubic-bezier(0.3, 0.37, 0.64, 0.71) 588ms backwards; }
     .c3 { animation: rise 450ms cubic-bezier(0.2, 0.8, 0.2, 1) 1180ms backwards; }
-    .s4 { animation: reveal 69ms cubic-bezier(0.31, 0.37, 0.65, 0.71) 683ms backwards; }
+    .s4 { animation: reveal 68ms cubic-bezier(0.31, 0.37, 0.65, 0.71) 683ms backwards; }
     .c4 { animation: rise 450ms cubic-bezier(0.2, 0.8, 0.2, 1) 1240ms backwards; }
     .s5 { animation: reveal 79ms cubic-bezier(0.31, 0.4, 0.65, 0.74) 765ms backwards; }
     .c5 { animation: rise 450ms cubic-bezier(0.2, 0.8, 0.2, 1) 1300ms backwards; }
@@ -24,11 +24,11 @@
   </style>
   <clipPath id="bar"><rect width="420" height="8" rx="4"/></clipPath>
   <g clip-path="url(#bar)">
-    <g transform="translate(0 0)"><rect class="s0" width="249.85" height="8" fill="#257de0"/></g>
-    <g transform="translate(251.85 0)"><rect class="s1" width="69.12" height="8" fill="#f47230"/></g>
-    <g transform="translate(322.97 0)"><rect class="s2" width="38.94" height="8" fill="#00b894"/></g>
-    <g transform="translate(363.91 0)"><rect class="s3" width="24.64" height="8" fill="#f2a600"/></g>
-    <g transform="translate(390.55 0)"><rect class="s4" width="12.67" height="8" fill="#ee7fac"/></g>
+    <g transform="translate(0 0)"><rect class="s0" width="249.92" height="8" fill="#257de0"/></g>
+    <g transform="translate(251.92 0)"><rect class="s1" width="69.09" height="8" fill="#f47230"/></g>
+    <g transform="translate(323.01 0)"><rect class="s2" width="38.92" height="8" fill="#00b894"/></g>
+    <g transform="translate(363.93 0)"><rect class="s3" width="24.63" height="8" fill="#f2a600"/></g>
+    <g transform="translate(390.56 0)"><rect class="s4" width="12.66" height="8" fill="#ee7fac"/></g>
     <g transform="translate(405.22 0)"><rect class="s5" width="8.78" height="8" fill="#008a17"/></g>
     <g transform="translate(416 0)"><rect class="s6" width="4" height="8" fill="#818b98"/></g>
   </g>
